@@ -1,0 +1,7 @@
+{
+  "name": " DecisionLens AI",
+  "description": "DecisionLens AI: Powered by NexVoid. Empowering citizens by translating complex government notices and official circulars into clear, actionable, and jargon-free guidance to ensure timely and confident compliance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
