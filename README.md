@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# DecisionLens AI
 
-# Run and deploy your AI Studio app
+DecisionLens AI, powered by NexVoid, is a civic-assistance prototype designed to help users understand complex official notices and government communications.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1imvtvt1QnT31XRbGS1AOyCBLh-efxYS5
+- Document upload and camera scanning.
+- Plain-language summaries and intent extraction.
+- Structured action steps, deadlines and potential consequences.
+- Language-aware explanations and document-based follow-up questions.
 
-## Run Locally
+## Technology
 
-**Prerequisites:**  Node.js
+React, TypeScript, Vite and the Google Gen AI SDK.
 
+## Local development
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Prerequisites: Node.js, npm and a Gemini API key.
+
+1. Clone this repository.
+2. Run `npm install`.
+3. Create a local `.env.local` file containing `GEMINI_API_KEY=your_key_here`.
+4. Run `npm run dev` to start the development server.
+5. Run `npm run build` to create a production build.
+
+## Security and limitations
+
+This is a prototype, not a production-ready service. The current Vite configuration embeds the Gemini API key in browser code; keep testing local and move AI requests to a server-side endpoint before deploying publicly. Never commit credentials or submit sensitive documents to an untrusted deployment. Model availability and output quality have not been verified in this documentation review. AI-generated interpretations must be checked against the original notice and official sources; this is not legal advice.
+
+## Related documentation
+
+[AI for Bharat — design and requirements](https://github.com/sujit3233/AI-For-Bharat)
